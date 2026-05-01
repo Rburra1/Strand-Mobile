@@ -1,0 +1,16 @@
+node_modules/
+.expo/
+.expo-shared/
+dist/
+web-build/
+ios/
+android/
+.DS_Store
+*.log
+*.tsbuildinfo
+.env
+.env.local
+expo-env.d.ts
+
+# Fonts are downloaded by setup.sh, not committed (license-aware)
+assets/fonts/
